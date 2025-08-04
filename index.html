@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ultimate Recipe Finder</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <h1>Ultimate Recipe Finder 🍽️</h1>
+
+  <section>
+    <div class="form-group">
+      <label for="ingredients">Ingredients (comma-separated):</label>
+      <input type="text" id="ingredients" placeholder="e.g. chicken, rice, tomato" />
+    </div>
+
+    <div class="form-group">
+      <label for="category">Category (Meal Type):</label>
+      <select id="category">
+        <option value="">-- Select --</option>
+        <option value="main course">Main Course</option>
+        <option value="side dish">Side Dish</option>
+        <option value="dessert">Dessert</option>
+        <option value="appetizer">Appetizer</option>
+        <option value="salad">Salad</option>
+        <option value="breakfast">Breakfast</option>
+        <option value="soup">Soup</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="area">Cuisine:</label>
+      <select id="area">
+        <option value="">-- Select --</option>
+        <option value="American">American</option>
+        <option value="Mexican">Mexican</option>
+        <option value="Indian">Indian</option>
+        <option value="Italian">Italian</option>
+        <option value="Chinese">Chinese</option>
+        <option value="Japanese">Japanese</option>
+        <option value="Thai">Thai</option>
+      </select>
+    </div>
+
+    <button id="searchBtn">🔍 Search Recipes</button>
+    <button id="viewFavoritesBtn">⭐ View Favorites</button>
+    <button id="backToSearchBtn" class="hidden">← Back to Search</button>
+  </section>
+
+  <div id="loading" class="hidden" aria-live="polite">
+    <p>Loading recipes...</p>
+  </div>
+
+  <section id="results"></section>
+
+  <section id="recipeDetails" class="hidden">
+    <button id="backBtn">← Back to Results</button>
+    <div id="detailContent"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

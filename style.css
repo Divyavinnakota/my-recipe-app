@@ -1,0 +1,160 @@
+/* Basic reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fff8f0;
+  color: #333;
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #d35400;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+input[type="text"],
+select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 2px solid #d35400;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+select:focus {
+  outline: none;
+  border-color: #e67e22;
+}
+
+button {
+  background-color: #d35400;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  margin-right: 10px;
+  margin-top: 10px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #e67e22;
+}
+
+#loading {
+  text-align: center;
+  margin: 20px 0;
+  font-weight: 600;
+  color: #d35400;
+}
+
+#results > div,
+#recipeDetails > div {
+  background: #fff;
+  border: 1px solid #d35400;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 1px 1px 6px rgba(211, 84, 0, 0.2);
+}
+
+#results img,
+#recipeDetails img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+#results h3,
+#recipeDetails h2 {
+  margin-bottom: 10px;
+  color: #d35400;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Social share buttons */
+.social-share {
+  margin-top: 20px;
+}
+
+.social-share button {
+  background-color: #f39c12;
+  margin-right: 10px;
+}
+
+.social-share button:hover {
+  background-color: #f1c40f;
+}
+
+/* Comments section */
+#commentsSection {
+  margin-top: 25px;
+}
+
+#commentInput {
+  width: 100%;
+  min-height: 60px;
+  padding: 8px 12px;
+  border: 2px solid #d35400;
+  border-radius: 5px;
+  resize: vertical;
+  font-size: 1rem;
+}
+
+#addCommentBtn {
+  margin-top: 8px;
+  background-color: #d35400;
+}
+
+#commentsList {
+  list-style-type: disc;
+  margin-left: 20px;
+  margin-top: 10px;
+  color: #555;
+}
+
+#commentsList li {
+  margin-bottom: 6px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .social-share button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
